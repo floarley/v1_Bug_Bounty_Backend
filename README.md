@@ -65,3 +65,12 @@ API для платформы bug bounty
 | PATCH | `/bug-reports/{id}/triage` | Триаж отчёта |
 | POST | `/bug-reports/{id}/comments` | Добавить комментарий |
 | GET | `/bug-reports/{id}/comments` | Комментарии к отчёту |
+
+
+### Про запуск
+
+1. Клонируйте репозиторий
+2. Создайте `.env`
+3. Запустите бд в docker с помощью команды: `docker compose up -d`
+4. Создайте окружение и установите зависимости
+5. Запустите сам сервер командой: `uvicorn src.main:app --reload`
