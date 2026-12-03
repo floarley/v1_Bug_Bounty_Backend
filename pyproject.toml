@@ -1,0 +1,12 @@
+[project]
+name = "bug-bounty-platform"
+version = "0.1.0"
+description = "Bug Bounty Platform API"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
